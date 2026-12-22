@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "learningTrackMetadata.json, version 1",
+  "type": "object",
+  "required": ["version", "songs"],
+  "properties": {
+    "version": { "const": 1 },
+    "source": { "type": "string" },
+    "sourceType": { "enum": ["google", "dropbox", "local"] },
+    "songs": { "type": "array", "items": { "$ref": "#/$defs/song" } },
+    "playlists": { "type": "array", "items": { "$ref": "#/$defs/playlist" } }
+  },
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" },
+    "id": {
+      "type": "string",
+      "pattern": "\\S",
+      "not": { "pattern": "^(local|guess):" }
+    },
+    "song": {
+      "type": "object",
+      "required": ["id", "title", "tracks"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/text" },
+        "tracks": { "type": "array", "items": { "$ref": "#/$defs/track" } },
+        "loopSets": { "type": "array", "items": { "$ref": "#/$defs/loopSet" } }
+      }
+    },
+    "track": {
+      "type": "object",
+      "required": ["path", "part"],
+      "properties": {
+        "path": { "$ref": "#/$defs/text" },
+        "part": { "$ref": "#/$defs/text" }
+      }
+    },
+    "loopSet": {
+      "type": "object",
+      "required": ["tracks", "loops"],
+      "properties": {
+        "tracks": { "type": "array", "items": { "type": "string" } },
+        "loops": { "type": "array", "items": { "$ref": "#/$defs/loop" } }
+      }
+    },
+    "loop": {
+      "type": "object",
+      "required": ["name", "start", "end"],
+      "properties": {
+        "name": { "type": "string" },
+        "start": { "type": "number", "minimum": 0 },
+        "end": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "playlist": {
+      "type": "object",
+      "required": ["id", "name", "songs"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/text" },
+        "folder": { "type": ["string", "null"] },
+        "songs": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

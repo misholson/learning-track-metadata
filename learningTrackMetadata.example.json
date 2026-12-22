@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "shine",
+      "title": "Shine",
+      "tracks": [
+        { "path": "Shine/Shine - Tenor.mp3", "part": "Tenor" },
+        { "path": "Shine/Shine - Lead.mp3", "part": "Lead" },
+        { "path": "Shine/Shine - Baritone.mp3", "part": "Baritone" },
+        { "path": "Shine/Shine - Bass.mp3", "part": "Bass" },
+        { "path": "Shine/Shine - Mix.mp3", "part": "Mix" }
+      ],
+      "loopSets": [
+        {
+          "tracks": [
+            "Shine/Shine - Tenor.mp3",
+            "Shine/Shine - Lead.mp3",
+            "Shine/Shine - Baritone.mp3",
+            "Shine/Shine - Bass.mp3",
+            "Shine/Shine - Mix.mp3"
+          ],
+          "loops": [
+            { "name": "Intro", "start": 0, "end": 18.5 },
+            { "name": "Tag", "start": 92.5, "end": 110 }
+          ]
+        }
+      ]
+    }
+  ],
+  "playlists": [
+    { "id": "contest", "name": "Contest Set", "songs": ["shine"] }
+  ]
+}
