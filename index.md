@@ -1,10 +1,27 @@
-# learningTrackMetadata.json
+# Welcome to Riser Ready
 
-Riser Ready is a player for barbershop quartet learning tracks. It normally infers songs and parts from file names. Instead, you can place a file called `learningTrackMetadata.json` level of a folder that defines the metadata explicitly: titles, parts, practice loops and playlists.
+[FAQs](faqs.md)
 
-The app can export this file, but you can also write it by hand, with a script or with an AI assistant.
+Riser Ready is a music player for barbershop quartet learning tracks. You can download songs from public or "Anyone with the link" folders in Google Drive or Dropbox, as well as from local folders on your device. The app will make a best guess about the titles and parts of the songs in the folder and import them to a playlist.
 
-- [Format reference](format.md): every property and rule
-- [Writing the file without the app](writing.md): steps, a checklist and an AI prompt
-- [Example file](learningTrackMetadata.example.json)
-- [JSON Schema](learningTrackMetadata.schema.json), to check a file before using it
+Rather than treating each MP3 file as its own song, Riser Ready groups multiple part tracks together into a single song that you can view from the player. Switching parts no longer means switching to another song in your player or hunting around for an MP3 file you didn't previously import. Simply click on the Part dropdown and select your new part. You won't even lose your place in the song!
+
+From Riser Ready's player screen you can easily shift the balance to the left to hear your own part or duet with another part. When you have the song memorized you can easily shift to the right to hear yourself against the other three parts. You can also speed up or slow down the track to help nail down tricky parts.
+
+## Importing Music
+
+Importing music is easy with Riser Ready! If you belong to a chorus or quartet that manages its music with Google Drive or Dropbox, you can simply paste the link into the "Import a Folder" screen. You can also navigate to a folder on your device. Riser Ready will import all the music in that folder and its subfolders.
+
+The app does its best to infer the name of the song and the part from the filename. However, inconsistent naming schemes, typos, or songs with more than the traditional four parts may confuse its ability to do so accurately. When this happens, you can always make manual fixes to song names or part names after importing. From the edit song screen, you can also renamer parts, or add a particular file as a part in another song. This process should only need to be done once.
+
+The easiest way to ensure that Riser Ready works well is to give your learning track files clear and consistent names. For example: `Song Title - Part.mp3`. Also, the owner of a folder can export Riser Ready metadata into to JSON file that lives in the root of the source folder, and after that anyone who imports from that folder will get that information. You can generate this file by clicking "Export song info" from a Playlist's menu. See [Learning Track Metadata](learningTrackMetadata.md) for information on this the format of this file.
+
+## Loops
+
+In Riser Ready, you can define "loops", or short sections of songs, if you prefer to learn music a few measures at a time. You can manually define loops by dragging on a timeline, or by entering the start and end times. You can also define loops using "Tap Along" mode, where at the end of one section/beginning of the next you click a button and it will create the loops for you.
+
+Once your loops are created, you can listen to a loop on repeat until you are satisfied with it, then press the Next button to move on to the next loop. You can switch between "Song mode" (listen to the whole song) and "Loop mode" (listen to one loop at a time) from the player screen.
+
+## FAQs
+
+[View our FAQ page for frequently asked questions.](faqs.md)
