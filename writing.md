@@ -51,7 +51,7 @@ Give it your file list and this:
 > - Write parts as `Tenor`, `Lead`, `Baritone`, `Bass` or `Mix`. Common short forms: `Ten`, `Tnr` or `T` is Tenor; `Ld`, `Melody` or `L` is Lead; `Bari`, `Bar` or `Br` is Baritone; `Bs` or `Bss` is Bass.
 > - `B` alone can be Bass or Baritone. Decide from the other files of the song.
 > - `Full`, `All`, `Quartet`, `Balanced`, `Blend`, `Tutti` or `Full Mix` is `Mix`. So is a file with no part word among files that have one.
-> - `Bass Missing`, `Minus Bass`, `No Bass` or `Without Bass` is every part except the bass. Name its part `Bass Missing`, not `Bass`.
+> - `Bass Missing`, `Minus Bass`, `No Bass` or `Without Bass` is every part except the bass. Name its part `Bass (Missing)`, not `Bass`.
 > - Words such as `Predominant`, `Dominant`, `Solo`, `Left`, `Right`, `Only`, `Track` or `Learning` say how it was recorded. Leave them out of the title and part.
 > - Drop leading track numbers and file extensions from titles, turn underscores into spaces, and use normal title capitals.
 > - Treat small differences in spelling or punctuation between files as the same song.

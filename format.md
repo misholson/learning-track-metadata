@@ -45,7 +45,7 @@ A song with none of its audio files in the folder is skipped.
 - List each file once. If two songs list it, the first one gets it.
 - Audio files you don't list are still imported, inferred from their names.
 
-The standard parts are `Tenor`, `Lead`, `Baritone`, `Bass` and `Mix` (all parts together). Any other text is a part of its own, such as `Descant` or `Tenor Missing`. Write `Baritone` in full: `Bari` would count as a separate part.
+The standard parts are `Tenor`, `Lead`, `Baritone`, `Bass` and `Mix` (all parts together). Any other text is a part of its own, such as `Descant` or `Tenor (Missing)`. Write `Baritone` in full: `Bari` would count as a separate part.
 
 ## Loop set
 
@@ -72,7 +72,7 @@ Put each track in at most one loop set.
 |---|---|---|---|
 | `id` | string | yes | Unique in the file. |
 | `name` | string | yes | |
-| `folder` | string | no | The top-level subfolder this playlist gathers, if any. Songs found there later are added to it. |
+| `folder` | string | no | The subfolder this playlist gathers, if any, such as `Christmas` or `Christmas/Quartet`. Folders for a single part are left out of it. Songs found there later are added to it. If the folder is renamed, the app uses the one that holds most of the playlist's songs. |
 | `songs` | array of strings | yes | Song IDs, in play order. |
 
 Without `playlists`, the app makes them from the folder layout. With them, put every song in at least one. A playlist with no songs in the folder is skipped.
