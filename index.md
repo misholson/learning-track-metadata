@@ -8,6 +8,10 @@ Rather than treating each MP3 file as its own song, Riser Ready groups multiple 
 
 From Riser Ready's player screen you can easily shift the balance to the left to hear your own part or duet with another part. When you have the song memorized you can easily shift to the right to hear yourself against the other three parts. You can also speed up or slow down the track to help nail down tricky parts.
 
+## Getting Started
+
+The first time you open Riser Ready, a short tutorial walks you through importing a folder and using the player, then asks which part you sing. You can skip it, and you can run it again any time with **Start** next to **Tutorial** on the Settings tab.
+
 ## Importing Music
 
 Importing music is easy with Riser Ready! If you belong to a chorus or quartet that manages its music with Google Drive or Dropbox, you can simply paste the link into the "Import a Folder" screen. You can also navigate to a folder on your device. Riser Ready will import all the music in that folder and its subfolders.
