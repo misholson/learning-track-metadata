@@ -18,7 +18,7 @@ Importing music is easy with Riser Ready! If you belong to a chorus or quartet t
 
 The app does its best to infer the name of the song and the part from the filename. However, inconsistent naming schemes, typos, or songs with more than the traditional four parts may confuse its ability to do so accurately. When this happens, you can always make manual fixes to song names or part names after importing. From the edit song screen, you can also renamer parts, or add a particular file as a part in another song. This process should only need to be done once.
 
-The easiest way to ensure that Riser Ready works well is to give your learning track files clear and consistent names. For example: `Song Title - Part.mp3`. Also, the owner of a folder can export Riser Ready metadata into to JSON file that lives in the root of the source folder, and after that anyone who imports from that folder will get that information. You can generate this file by clicking "Export song info" from a Playlist's menu. See [Learning Track Metadata](learningTrackMetadata.md) for information on this the format of this file.
+The easiest way to ensure that Riser Ready works well is to give your learning track files clear and consistent names. For example: `Song Title - Part.mp3`.
 
 ## Loops
 
