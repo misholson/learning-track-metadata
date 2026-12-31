@@ -1,6 +1,6 @@
 # Welcome to Riser Ready
 
-[FAQs](faqs.md)
+[FAQs](faqs.md) | [Privacy Policy](privacy.md)
 
 Riser Ready is a music player for barbershop quartet learning tracks. You can download songs from public or "Anyone with the link" folders in Google Drive or Dropbox, as well as from local folders on your device. The app will make a best guess about the titles and parts of the songs in the folder and import them to a playlist.
 
@@ -19,6 +19,10 @@ Importing music is easy with Riser Ready! If you belong to a chorus or quartet t
 The app does its best to infer the name of the song and the part from the filename. However, inconsistent naming schemes, typos, or songs with more than the traditional four parts may confuse its ability to do so accurately. When this happens, you can always make manual fixes to song names or part names after importing. From the edit song screen, you can also renamer parts, or add a particular file as a part in another song. This process should only need to be done once.
 
 The easiest way to ensure that Riser Ready works well is to give your learning track files clear and consistent names. For example: `Song Title - Part.mp3`.
+
+## Private Google Drive folders
+
+In versions of Riser Ready that offer Google sign-in (look for **Google Drive** on the Settings tab), you can also import a folder that is shared only with certain people. Tap **Browse Google Drive** to find it in My Drive, Shared with me or a shared drive, or paste its link, and sign in with a Google account that can open it. Google asks you to let Riser Ready view your Drive files: the app uses this to show you your folders, download the songs of the one you import to your device and later check it for new ones. It never changes anything in your Drive, and nothing is sent anywhere else. The [Privacy Policy](privacy.md) has the details.
 
 ## Loops
 
