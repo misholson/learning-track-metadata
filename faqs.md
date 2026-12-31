@@ -14,6 +14,10 @@ If you feel like a file should have should have matched an existing song and did
 
 ## Can I import sheet music?
 
-Currently, no.
+Yes, as PDF files. When you import a folder, Riser Ready matches each PDF in it to a song by its file or folder name. A name such as `Song Title.pdf` works best. You can also tap **+ Add Sheet Music** at the bottom of the player screen and choose a PDF on your device.
 
-I made the decision early on that I wanted Riser Ready to be really good at importing and listening to learning tracks, and have a fairly simple user interface. Sheet music adds more complexity. That said, if enough people are interested in it I will consider it.
+Once a song has sheet music, tap **Open Sheet Music** to read it. Tap the middle of the screen to hide the playback controls and the back button and read full screen, and tap it again to bring them back. If a song has more than one PDF, Riser Ready asks which one to use the first time and remembers your answer. To remove sheet music from a song, use the edit song screen.
+
+## Can I write on my sheet music?
+
+Yes. Open the sheet music and tap the pencil in the upper right. Tap the checkmark to save and close the tools, or the X to close them without saving. Riser Ready keeps your marks on your device, along with a copy of the PDF that includes them. Your original file is never changed. The eraser only removes marks you made in the app.

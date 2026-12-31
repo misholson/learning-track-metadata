@@ -22,7 +22,21 @@ The easiest way to ensure that Riser Ready works well is to give your learning t
 
 ## Private Google Drive folders
 
-In versions of Riser Ready that offer Google sign-in (look for **Google Drive** on the Settings tab), you can also import a folder that is shared only with certain people. Tap **Browse Google Drive** to find it in My Drive, Shared with me or a shared drive, or paste its link, and sign in with a Google account that can open it. Google asks you to let Riser Ready view your Drive files: the app uses this to show you your folders, download the songs of the one you import to your device and later check it for new ones. It never changes anything in your Drive, and nothing is sent anywhere else. The [Privacy Policy](privacy.md) has the details.
+In versions of Riser Ready that offer Google sign-in (look for **Google Drive** on the Settings tab), you can also import a folder that is shared only with certain people. Tap **Browse Google Drive** to find it in My Drive, Shared with me or a shared drive, or paste its link, and sign in with a Google account that can open it. Google asks you to let Riser Ready view your Drive files: the app uses this to show you your folders, download the songs and sheet music of the one you import to your device and later check it for new ones. It never changes anything in your Drive, and nothing is sent anywhere else. The [Privacy Policy](privacy.md) has the details.
+
+## Your Songs
+
+In a playlist or your library, tap a song to open it in the player, or tap its play button to start it right away.
+
+## Sheet Music
+
+Riser Ready can show the sheet music for a song while you practice. PDF files in a folder you import are matched to songs by their file or folder names, or you can tap **+ Add Sheet Music** on the player screen and choose a PDF on your device.
+
+Tap **Open Sheet Music**, or the document button beside a song in a list, to read it. The controls along the bottom let you play and pause, change parts, shift the balance and adjust the speed without leaving the page. To find a pitch, tap the piano button at the right of the controls. The keyboard opens on middle C; drag the bar above it to reach higher or lower keys, and tap the X to go back to the controls. Pinch to zoom in, and double-tap to fit the page to the screen again. Tap the middle of the screen to hide the controls and read full screen, tap it again to bring them back, and use the back button or swipe right from the left edge to return to the player.
+
+### Marking Up Your Music
+
+Tap the pencil in the upper right to write on your sheet music: draw straight or freehand lines, add text, erase, undo and redo. Hold a line or text tool to change its color and size, or the font. To add text, choose the text tool, tap the page and type in the box. Drag the circle on top to move it, or the circles on its sides to resize it, and tap elsewhere when you're done. Tap your text again to change it. With a tool selected, one finger draws and two fingers zoom; tap the tool again to scroll with one finger. Tap the checkmark to save and close the tools. Your marks are kept on your device, and your original file is never changed.
 
 ## Loops
 
