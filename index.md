@@ -6,7 +6,7 @@ Riser Ready is a music player for barbershop quartet learning tracks. You can do
 
 Rather than treating each MP3 file as its own song, Riser Ready groups multiple part tracks together into a single song that you can view from the player. Switching parts no longer means switching to another song in your player or hunting around for an MP3 file you didn't previously import. Simply click on the Part dropdown and select your new part. You won't even lose your place in the song!
 
-From Riser Ready's player screen you can easily shift the balance to the left to hear your own part or duet with another part. When you have the song memorized you can easily shift to the right to hear yourself against the other three parts. You can also speed up or slow down the track to help nail down tricky parts.
+From Riser Ready's player screen you can easily shift the balance to the left to hear your own part or duet with another part. When you have the song memorized you can easily shift to the right to hear yourself against the other three parts. You can also speed up or slow down the track to help nail down tricky parts, or raise or lower its pitch a half step at a time to sing it in another key. Riser Ready remembers these settings for each song.
 
 ## Getting Started
 
