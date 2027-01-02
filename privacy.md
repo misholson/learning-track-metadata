@@ -1,6 +1,6 @@
 # Riser Ready Privacy Policy
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
 
 Riser Ready is a music player for learning tracks. It has no user accounts of its own, no advertising and no analytics, and its developer runs no server that receives your data. What you import stays on your device.
 
@@ -30,6 +30,8 @@ Riser Ready's use and transfer of information received from Google APIs adheres 
 ## Dropbox
 
 To open a Dropbox folder link, you sign in to your Dropbox account. The app reads the names, sizes and modification dates of the files in the folders you link and downloads their audio and sheet music to your device. It changes nothing in your Dropbox. Sign out on the Settings tab to end the access.
+
+In versions of the app that offer it, you can also browse your Dropbox for a folder to import, including folders shared with you that you haven't added to it. For this the app reads the names of those folders, and of the files in a folder you open, to count its songs. What you only look through isn't saved. The folders you import this way are read and downloaded as linked folders are.
 
 ## Camera
 

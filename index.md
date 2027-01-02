@@ -16,6 +16,8 @@ The first time you open Riser Ready, a short tutorial walks you through importin
 
 Importing music is easy with Riser Ready! If you belong to a chorus or quartet that manages its music with Google Drive or Dropbox, you can simply paste the link into the "Import a Folder" screen. You can also navigate to a folder on your device. Riser Ready will import all the music in that folder and its subfolders.
 
+In versions of Riser Ready that offer it, you can also tap **Browse Dropbox** to find a folder in your Dropbox, or one shared with you, without needing its link.
+
 The app does its best to infer the name of the song and the part from the filename. However, inconsistent naming schemes, typos, or songs with more than the traditional four parts may confuse its ability to do so accurately. When this happens, you can always make manual fixes to song names or part names after importing. From the edit song screen, you can also renamer parts, or add a particular file as a part in another song. This process should only need to be done once.
 
 The easiest way to ensure that Riser Ready works well is to give your learning track files clear and consistent names. For example: `Song Title - Part.mp3`.
